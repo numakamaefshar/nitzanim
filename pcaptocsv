@@ -1,0 +1,1 @@
+for %f in (C:\Users\Rebecca\Desktop\DNS-Tunnel-Datasets-main\Normal\*.pcap) do tshark -r "%f" -T fields -e ip.src -e ip.dst -e dns.qry.name >> all_dns.csv
